@@ -1,7 +1,6 @@
 # Vector2
 
-A React/Electron PS2 library and launcher with an experimental MIPS interpreter. It is not a standalone commercial PS2 emulator.
-
+A React/Electron PS2 library and launcher with an experimental MIPS interpreter. It has only core functions so dont be suprised when something doesnt work!
 ## Desktop
 
 Use Node.js 22.12+ and npm. From the project root:
