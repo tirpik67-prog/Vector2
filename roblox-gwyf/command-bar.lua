@@ -17,7 +17,7 @@ for _, n in ipairs({"GWYF_Main", "GWYF_Movement", "GWYF_HUD", "GWYF_Client"}) do
 		local o = p:FindFirstChild(n); if o then o:Destroy() end
 	end
 end
-SP.CharacterAutoLoads = false
+game.Players.CharacterAutoLoads = false
 local root = Instance.new("Folder", RS); root.Name = TAG
 local rem = Instance.new("Folder", root); rem.Name = "Remotes"
 for _, n in ipairs({"StateChanged", "Customize", "Action", "Notify", "Admin"}) do
@@ -44,7 +44,7 @@ local state = root:FindFirstChild("State")
 if not state then
 	state = Instance.new("Folder"); state.Name = "State"; state.Parent = root
 end
-SP.CharacterAutoLoads = false
+game.Players.CharacterAutoLoads = false
 for k, v in pairs({Day = 1, Phase = "Lobby", TimeLeft = 300, Bank = 0, Quota = 500, Tickets = 0, Floor = 1, UnlockedFloor = 1}) do state:SetAttribute(k, v) end
 local C = {DAY = 300, QUOTA = 500, STEP = 1.6, UNLOCK = {0, 500, 2500, 10000},
 	NAMES = {"VELVET HALL", "EMERALD ROOM", "MIDNIGHT CLUB", "GOLDEN CEILING"},

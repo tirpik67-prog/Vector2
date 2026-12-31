@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GWYF Web — Gamble With Your Friends</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<!-- HUD -->
+<div id="hud" class="hidden">
+  <div id="topbar">
+    <span id="tDay" class="gold">DAY 1 | LOBBY</span>
+    <span id="tTime">05:00</span>
+    <span id="tBank" class="green">BANK $0</span>
+    <span id="tQuota" class="red">QUOTA $500</span>
+    <span id="tTix" class="blue">TIX 0 | VIP LOCKED</span>
+  </div>
+  <div id="crosshair">+</div>
+  <div id="prompt"></div>
+  <div id="toasts"></div>
+  <div id="hint">WASD Move | Shift Sprint | Space Jump | E Interact | T Customize | M Admin | F3 Debug | Esc Mouse</div>
+</div>
+
+<!-- Start screen -->
+<div id="start" class="overlay">
+  <div class="panelBox startBox">
+    <h1>GAMBLE <span class="gold">WITH YOUR FRIENDS</span></h1>
+    <p class="sub">Web prototype — 5-minute days, shared bank, rising quota, four games of chance.</p>
+    <div class="row"><label>Suit</label><div id="suitRow" class="swatches"></div></div>
+    <div class="row"><label>Skin</label><div id="skinRow" class="swatches"></div></div>
+    <div class="row"><label>Accent</label><div id="accRow" class="swatches"></div></div>
+    <div class="row"><label>Hat</label><div id="hatRow" class="swatches swText"></div></div>
+    <div class="row"><label>Build</label><div id="buildRow" class="swatches swText"></div></div>
+    <button id="playBtn" class="bigBtn">ENTER JEFF BOOTH'S PARADISE</button>
+    <p class="tiny">Your body shows when you look down. Casino full of AI gamblers to lose money with.</p>
+  </div>
+</div>
+
+<!-- Game modal -->
+<div id="modal" class="overlay hidden">
+  <div class="panelBox gameBox">
+    <div class="gHead"><span id="gTitle">GAME</span><button id="gClose" class="closeBtn">X</button></div>
+    <div id="gBody"></div>
+  </div>
+</div>
+
+<!-- Day result -->
+<div id="result" class="overlay hidden">
+  <div class="panelBox">
+    <h2 id="resTitle">QUOTA MET</h2>
+    <p id="resText"></p>
+    <button id="resBtn" class="bigBtn">NEXT DAY</button>
+  </div>
+</div>
+
+<!-- Admin -->
+<div id="admin" class="panelBox adminPanel hidden">
+  <div class="gHead"><span>ADMIN PANEL</span><button id="aClose" class="closeBtn">X</button></div>
+  <div id="aBody"></div>
+</div>
+
+<!-- Debug -->
+<div id="debug" class="hidden"></div>
+
+<script src="vendor/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
