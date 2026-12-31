@@ -7,7 +7,10 @@ A 3D browser version of the *Gamble With Your Friends* loop (Steam app 3892270, 
 ## Features
 
 - **First-person movement** — WASD + mouse look (pointer lock), sprint with FOV kick, jump, momentum/friction physics, step-up stairs, head bob, visible body when you look down.
-- **The GWYF loop** — 5:00 days, quota `$500 × 1.6^(Day−1)`, +3 Tickets on quota / +1 pity Ticket on miss, **VIP mezzanine unlocks at $2,500** with high-stakes tables, save persists in `localStorage`.
+- **The GWYF loop** — 5:00 days, quota `$500 × 1.6^(Day−1)`, new games start with a **$200** shared bank, +3 Tickets on quota / +1 pity Ticket on miss, **VIP mezzanine unlocks at $2,500** with high-stakes tables, save persists in `localStorage`.
+- **Visuals (v2)** — procedural textures (felt, wood grain, marble, carpet, wallpaper, starry night sky, pinstripe suits, card faces), real-time shadows, spotlights over tables, city skyline, dust motes in the light, paintings, columns, chandeliers, velvet rope at the VIP stairs.
+- **3D props (v2)** — spinning roulette wheel with numbered pockets, slot reels that scroll and stop on the same symbols as the popup, blackjack cards dealt face-up/face-down on the table, bar with bottles and glasses, stools.
+- **Characters (v2)** — jointed arms and legs with a walk cycle, celebrate pose on wins, head-shake on losses; `H` opens a how-to-play screen.
 - **Four playable minigames** — Blackjack (3:2, dealer stands on 17), Roulette (colors/odd/even/half 2×, straight number 36×), Slots (pairs 1.5×, triples up to 77×), Plinko (0.2×–10× buckets, real bouncing-ball physics). All bets and payouts run through the **shared bank**.
 - **AI gamblers** — Ricky, Lola and Dice wander the floor, bet into the shared bank, win/lose with emote jumps and toasts.
 - **Custom player** — suit color, skin tone, accent, hat (Top Hat / Bowler / Cap / Crown / Horns), body build — Slim is faster and jumps higher, Chunky is slower and wider. Press **T** to re-open.
@@ -26,6 +29,7 @@ A 3D browser version of the *Gamble With Your Friends* loop (Steam app 3892270, 
 | `M` | Admin panel |
 | `F3` | Debug overlay |
 | `R` | Respawn at plaza |
+| `H` | How to play |
 
 ## Files
 
